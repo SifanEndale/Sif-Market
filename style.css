@@ -1,0 +1,38 @@
+:root {
+    --primary-color: #263238;
+    --accent-color: #B88762;
+    --background-color: #F7F3ED;
+    --surface-color: #FFFFFF;
+    --text-color: #333333;
+    --muted-color: #777777;
+    --border-color: #E5DED5;
+    --heading-font: "Playfair Display", Georgia, serif;
+    --body-font: Arial, Helvetica, sans-serif;
+
+    * {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    line-height: 1.2;
+}
+h1 {
+    font-size: 2.5rem;
+}
+h2 {
+    font-size: 2rem;
+}
+h3 {
+    font-size: 1.5rem;
+}
