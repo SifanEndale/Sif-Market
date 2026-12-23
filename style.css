@@ -36,3 +36,71 @@ h2 {
 h3 {
     font-size: 1.5rem;
 }
+.container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 20px;
+
+}
+nav {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background-color: var(--primary-color);
+
+}
+
+nav ul {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    list-style: none;
+
+    margin: 0;
+
+    padding: 0;
+
+    gap: 20px;
+
+}
+
+nav a {
+
+    display: block;
+
+    padding: 15px 20px;
+
+    color: #FFFFFF;
+
+    text-decoration: none;
+
+    transition: background-color 0.3s ease;
+
+}
+
+nav a:hover{
+background-color: var(--accent-color);)
+color: #FFFFFF;
+}
+
+nav a:focus {
+
+    background-color: var(—accent-color);
+color: #FFFFFF;
+    outline: 2px solid #FFFFFF;
+    outline-offset: -3px;
+
+}
